@@ -1,0 +1,72 @@
+# ===========================
+# 🐍 Python Standard
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================
+# 🛡️ Security (CRITICAL)
+# ===========================
+# Never commit API keys!
+.env
+.env.local
+secrets.py
+
+# If your config.py has real passwords, uncomment the next line:
+# config.py
+
+# ===========================
+# 📊 Data Science & Quant
+# ===========================
+# Ignore raw large datasets
+*.csv
+*.xlsx
+*.xls
+*.h5
+*.hdf5
+*.parquet
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ===========================
+# 🚀 Dashboard Specifics (Exceptions)
+# ===========================
+# We generally ignore .json logs, BUT we need these two for the dashboard:
+!benchmark_state.json
+!portfolio_state.json
+!data/benchmark_state.json
+!data/portfolio_state.json
+
+# Keep the trained models so Streamlit can use them (HMM models are small)
+!*.pkl
+!data/processed/*.pkl
+
+# ===========================
+# 🖥️ IDE & OS
+# ===========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
